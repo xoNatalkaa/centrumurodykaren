@@ -252,3 +252,174 @@ footer p {
     }
 
 }
+/* ==============================
+   ZAKŁADKA URZĄDZENIA
+============================== */
+
+nav a.active {
+    color: var(--dark-gold);
+    border-bottom: 1px solid var(--gold);
+}
+
+
+/* NAGŁÓWEK PODSTRONY */
+
+.devices-intro {
+    text-align: center;
+    padding: 75px 8% 65px;
+    background: linear-gradient(
+        120deg,
+        #faf8f3,
+        #f2e9df
+    );
+}
+
+.subtitle {
+    color: var(--dark-gold);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 4px;
+}
+
+.devices-intro h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(44px, 5vw, 75px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.devices-intro h1 em {
+    color: var(--dark-gold);
+}
+
+.gold-line {
+    width: 65px;
+    height: 1px;
+    background-color: var(--gold);
+    margin: 25px auto;
+}
+
+.devices-intro p {
+    max-width: 720px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: #65584e;
+    line-height: 1.9;
+}
+
+
+/* UKŁAD KAFELKÓW */
+
+.devices-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1550px;
+    margin: 0 auto;
+    padding: 70px 6%;
+}
+
+
+/* POJEDYNCZY KAFELEK */
+
+.device-card {
+    display: block;
+    text-align: center;
+    background-color: white;
+    border: 1px solid #d5bd8c;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.device-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+
+    box-shadow:
+        0 15px 35px rgba(100, 75, 35, 0.13);
+}
+
+
+/* ZDJĘCIA URZĄDZEŃ */
+
+.device-card img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    background-color: var(--cream);
+    transition: transform 0.6s ease;
+}
+
+.device-card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* NAZWY URZĄDZEŃ */
+
+.device-card h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 500;
+    padding: 25px 10px 0;
+    color: var(--text);
+    transition: color 0.3s ease;
+}
+
+.device-card:hover h2 {
+    color: var(--dark-gold);
+}
+
+
+/* ZŁOTA LINIA POD NAZWĄ */
+
+.device-card::after {
+    content: "";
+    display: block;
+    width: 42px;
+    height: 1px;
+    background-color: var(--gold);
+    margin: 15px auto 28px;
+    transition: width 0.4s ease;
+}
+
+.device-card:hover::after {
+    width: 80px;
+}
+
+
+/* TABLETY */
+
+@media (max-width: 1000px) {
+
+    .devices-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+}
+
+
+/* TELEFONY */
+
+@media (max-width: 600px) {
+
+    .devices-grid {
+        grid-template-columns: 1fr;
+        padding: 35px 6%;
+    }
+
+    .devices-intro {
+        padding: 45px 6%;
+    }
+
+    .devices-intro p {
+        font-size: 14px;
+    }
+
+    .device-card h2 {
+        font-size: 27px;
+    }
+
+}
