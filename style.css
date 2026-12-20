@@ -1,0 +1,254 @@
+/* IMPORT CZCIONEK */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap');
+
+
+/* KOLORY STRONY */
+
+:root {
+    --white: #ffffff;
+    --cream: #faf8f3;
+    --beige: #ede3d7;
+    --gold: #b58b42;
+    --dark-gold: #87601f;
+    --text: #352e29;
+    --brown: #4a392d;
+}
+
+
+/* USTAWIENIA OGÓLNE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--white);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* GÓRNE MENU */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: var(--white);
+    border-bottom: 1px solid var(--beige);
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--dark-gold);
+}
+
+
+/* SEKCJA POWITALNA */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    min-height: 80vh;
+    padding: 70px 8%;
+
+    background: linear-gradient(
+        120deg,
+        #faf8f3,
+        #ede3d7
+    );
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-text h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 5vw, 82px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-text h1 em {
+    color: var(--dark-gold);
+    font-style: italic;
+}
+
+.hero-text p {
+    font-size: 17px;
+    max-width: 520px;
+    margin-bottom: 35px;
+    color: #65584e;
+}
+
+
+/* PRZYCISKI */
+
+.button {
+    display: inline-block;
+    background-color: var(--brown);
+    color: var(--white);
+    padding: 16px 32px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: var(--dark-gold);
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+/* LOGO W SEKCJI POWITALNEJ */
+
+.hero-image {
+    flex: 1;
+    max-width: 500px;
+    background-color: var(--white);
+    padding: 65px 25px;
+    border-radius: 50% 50% 8px 8px;
+    position: relative;
+
+    box-shadow:
+        0 15px 40px rgba(80, 60, 30, 0.10);
+}
+
+.hero-image::after {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid #d5b578;
+    border-radius: inherit;
+    pointer-events: none;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* STOPKA */
+
+footer {
+    background-color: var(--cream);
+    text-align: center;
+    padding: 40px 8%;
+    border-top: 1px solid var(--beige);
+}
+
+footer p {
+    font-size: 13px;
+    color: #74675c;
+    margin: 5px 0;
+}
+
+
+/* WERSJA NA TELEFONY I TABLETY */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 6%;
+        gap: 40px;
+    }
+
+    .hero-image {
+        width: 80%;
+        max-width: 380px;
+    }
+
+    .hero-text p {
+        margin: 0 auto 30px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .hero-image {
+        padding: 45px 15px;
+    }
+
+}
