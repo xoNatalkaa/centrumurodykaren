@@ -1,0 +1,52 @@
+.oxygen {width:90%;max-width:1220px;margin:26px auto 55px}
+.oxygen .back {display:inline-block;margin-bottom:22px;font-size:14px;color:#785321;text-decoration:underline;text-underline-offset:5px}
+.oxygen .opening,.oxygen .pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+.oxygen .opening,.oxygen .book {background:linear-gradient(125deg,#faf8f3,#f1e5d6)}
+.oxygen .opening>div {padding:clamp(26px,4vw,60px)}
+.oxygen small {color:#795619;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:600}
+.oxygen h1 {font-size:clamp(40px,5vw,73px);font-weight:400;margin:12px 0}
+.oxygen h2 {font-size:clamp(23px,2.2vw,34px);line-height:1.28;margin:14px 0 20px;text-wrap:balance}
+.oxygen .opening h2 {color:#855d1d;font-size:clamp(20px,1.65vw,26px)}
+.oxygen p {margin:14px 0;text-wrap:pretty}
+.oxygen .price {display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;border-top:1px solid #d5bd8c;padding-top:16px;margin:24px 0}
+.oxygen strong {color:#785321;white-space:nowrap}
+.oxygen img {width:100%;object-fit:cover}
+.oxygen .opening img {height:100%;min-height:0;object-position:52% center}
+.oxygen .pair {gap:7%;margin:clamp(42px,6vw,88px) auto;width:92%}
+.oxygen .machine {height:clamp(300px,32vw,420px);object-fit:contain}
+.oxygen .session img {aspect-ratio:4/5}
+.oxygen ol {list-style:none;counter-reset:step}
+.oxygen li {position:relative;padding:20px 0 0 48px;counter-increment:step;border-top:1px solid #dfcfb7}
+.oxygen li::before {content:counter(step,decimal-leading-zero);position:absolute;left:0;top:15px;color:#91671f;font:24px var(--font-title)}
+.oxygen h3 {font-size:18px}
+.oxygen .infusion {background:#faf6ef}
+.oxygen .infusion div {padding:8% 0 8% 10%}
+.oxygen .infusion img {height:100%;max-height:520px;object-position:center 43%}
+.oxygen .faq {max-width:840px;margin:55px auto}
+.oxygen details {border-bottom:1px solid #d5bd8c}
+.oxygen summary {cursor:pointer;list-style:none;padding:18px 0;font-weight:500;display:flex;justify-content:space-between;gap:12px}
+.oxygen summary::-webkit-details-marker {display:none}
+.oxygen summary::after {content:"+";color:#87601f;font-size:24px;line-height:1}
+.oxygen details[open] summary::after {content:"−"}
+.oxygen details p {margin:0 0 20px}
+.oxygen .book {text-align:center;border-top:1px solid #d5bd8c;padding:45px 5%}
+.oxygen .book .button {margin-top:10px}
+@media(max-width:850px){
+  .oxygen .opening,.oxygen .pair {grid-template-columns:1fr;gap:0}
+  .oxygen .pair {width:100%}
+  .oxygen .opening img,.oxygen .infusion img {height:auto;aspect-ratio:3/2}
+  .oxygen .session img {margin-bottom:26px;max-height:540px}
+  .oxygen .infusion div {padding:26px}
+  .oxygen .button {padding:14px 16px}
+  .oxygen h1 {font-size:clamp(30px,8vw,52px)}
+  .oxygen h2 {font-size:22px}
+  .oxygen li {padding-left:36px}
+  .oxygen h3 {font-size:16px}
+}
+
+.oxygen .benefits {background:#faf6ef;border-top:1px solid #d5bd8c;padding:clamp(24px,4vw,54px)}
+.oxygen .benefits ul {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 40px;list-style:none;margin:24px 0}
+.oxygen .benefits li {padding:14px 0 0 24px}
+.oxygen .benefits li::before {content:"✦";top:18px;font:14px Georgia}
+.oxygen .benefits p {font-size:14px;max-width:80ch}
+@media(max-width:720px){.oxygen .benefits ul{grid-template-columns:1fr}}
